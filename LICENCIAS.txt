@@ -1,0 +1,14 @@
+Modelos y bibliotecas utilizados por Mi Armario
+
+Modelos de inteligencia artificial
+- U^2-Netp (recorte rápido de fondo). Apache License 2.0. https://github.com/xuebinqin/U-2-Net
+- RMBG-1.4 de BRIA AI (recorte preciso). Licencia bria-rmbg-1.4: SOLO USO NO COMERCIAL.
+  https://huggingface.co/briaai/RMBG-1.4
+- FashionCLIP de Marqo (reconocimiento; se descarga de huggingface.co la primera vez). Apache License 2.0.
+  https://huggingface.co/Marqo/marqo-fashionCLIP
+
+Bibliotecas
+- ONNX Runtime Web (MIT), Transformers.js (Apache 2.0), Preact (MIT), idb (ISC), fflate (MIT)
+
+Tipografías
+- Bricolage Grotesque e Instrument Sans (SIL Open Font License 1.1)
