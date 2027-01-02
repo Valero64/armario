@@ -11,10 +11,15 @@
   <link rel="manifest" href="./manifest.webmanifest">
   <link rel="icon" href="./icon-menta.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="./icon-menta-192.png">
-  <script type="module" crossorigin src="./index-CM1_M7WN.js"></script>
+  <style>#intro{z-index:100;cursor:pointer;background:linear-gradient(135deg,#3fd0a8,#1b6fb8);flex-direction:column;justify-content:center;align-items:center;gap:18px;animation:.36s ease-in 1.3s forwards intro-out;display:flex;position:fixed;inset:0}#intro svg{width:170px;height:auto;overflow:visible}#intro g{transform-origin:32px 14px;animation:.65s ease-in-out .7s both intro-swing}#intro path{fill:none;stroke:#fff;stroke-width:3.4px;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:100;animation:.75s ease-in-out both intro-draw}#intro span{color:#fff;font:700 36px Bricolage Grotesque Variable,system-ui,sans-serif;animation:.43s ease-out .61s both intro-up}@keyframes intro-draw{0%{stroke-dashoffset:100px}to{stroke-dashoffset:0}}@keyframes intro-swing{0%,to{transform:rotate(0)}30%{transform:rotate(9deg)}65%{transform:rotate(-6deg)}85%{transform:rotate(2deg)}}@keyframes intro-up{0%{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}@keyframes intro-out{to{opacity:0;visibility:hidden}}@media (prefers-reduced-motion:reduce){#intro{display:none}}</style>
+  <script type="module" crossorigin src="./index-apCdYJBK.js"></script>
   <link rel="stylesheet" crossorigin href="./index-BK5B63oN.css">
 </head>
 <body>
+  <div id="intro" aria-hidden="true">
+    <svg viewBox="8 8 48 44" width="170" height="156"><g><path pathLength="100" d="M27 19a5 5 0 1 1 5 5v5l19 14c2 2 1 5-2 5H15c-3 0-4-3-2-5l19-14"/></g></svg>
+    <span>Mi Armario</span>
+  </div>
   <div id="app"></div>
   <noscript>Esta aplicación necesita JavaScript.</noscript>
 </body>
