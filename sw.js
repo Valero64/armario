@@ -1,8 +1,8 @@
 // Service worker: permite instalar la aplicación y usarla sin conexión.
 // Solo intercepta archivos propios; GitHub y la descarga de modelos van directos a la red.
-const CACHE = 'armario-app-5322df08199f';
+const CACHE = 'armario-app-6cd5b313eb21';
 const MODELS = 'armario-modelos-v1';
-const FILES = ["./","./LICENCIAS.txt","./bricolage-grotesque-extra-wght-normal-DEFwL0lm.woff2","./bricolage-grotesque-latin-ext-wght-normal-fWpxrYwH.woff2","./bricolage-grotesque-latin-wght-normal-C2m4YLzX.woff2","./icon-192.png","./icon-512.png","./icon.svg","./index-BHSh-Y6Q.js","./index-C4Ig2WAo.css","./index.html","./instrument-sans-extra-wght-normal-tfZwbwdb.woff2","./instrument-sans-latin-ext-wght-normal-8NMZjYNS.woff2","./instrument-sans-latin-wght-normal-C3if3YWj.woff2","./manifest.webmanifest","./maskable-512.png","./ort-wasm-simd-threaded.mjs","./ort-wasm-simd-threaded.wasm","./u2netp.onnx","./vision.worker-BixLvUpw.js"];
+const FILES = ["./","./LICENCIAS.txt","./bricolage-grotesque-extra-wght-normal-DEFwL0lm.woff2","./bricolage-grotesque-latin-ext-wght-normal-fWpxrYwH.woff2","./bricolage-grotesque-latin-wght-normal-C2m4YLzX.woff2","./icon-192.png","./icon-512.png","./icon.svg","./index-BK5B63oN.css","./index-CM1_M7WN.js","./index.html","./instrument-sans-extra-wght-normal-tfZwbwdb.woff2","./instrument-sans-latin-ext-wght-normal-8NMZjYNS.woff2","./instrument-sans-latin-wght-normal-C3if3YWj.woff2","./manifest.webmanifest","./maskable-512.png","./ort-wasm-simd-threaded.mjs","./ort-wasm-simd-threaded.wasm","./u2netp.onnx","./vision.worker-BixLvUpw.js"];
 
 self.addEventListener('install', (event) => {
   event.waitUntil((async () => {
